@@ -1,8 +1,11 @@
 # Changelog
-## April 19, 2015 @ 3:00PM EDT
+## April 19, 2015
 ### Lobby
 * Codes
 * DLCs
+* DLC Info Page on DLCs
 
 ### Levels
-* UI Updates
+* Night Vision Goggles
+* Performance Enhancements
+* Experimental Controller Support (Not Completed)
